@@ -86,9 +86,6 @@ I believe every error teaches something, every challenge makes us stronger, and 
 
 ### ✦ THINK DIFFERENT. BUILD BETTER. KEEP GROWING.
 
-**Gopal Ch Pandit**
-
-[Explore My Portfolio](https://verdant-sprinkles-13969a.netlify.app/)
 
 `console.log("The journey continues...");`
 
