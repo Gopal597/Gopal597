@@ -10,7 +10,7 @@
 
 ### Connect with me:
 <p align="left">
-  <a href="আপনার-লিংকডইন-লিংক-এখানে-দিন" target="blank">
+  <a href="https://linkedin.com" target="_blank">
     <img align="center" src="https://githubusercontent.com" alt="linkedin" height="30" width="40" />
   </a>
 </p>
