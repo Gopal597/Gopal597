@@ -1,150 +1,118 @@
-<!-- ================= HERO ================= -->
-
 <div align="center">
 
-# ◈ GOPAL CH PANDIT
+# ✦ GOPAL CH PANDIT
 
-### `Full Stack Developer` · `Backend Engineer`
+### `Developer | Creator | Lifelong Learner`
 
-**Turning ideas into functional digital experiences.**
+**I don't just write code. I build, explore and evolve.**
 
 <br/>
 
-<a href="https://verdant-sprinkles-13969a.netlify.app/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-65E6C4?style=for-the-badge&logo=firefox&logoColor=black" />
-</a>
-<a href="https://github.com/gopal597">
-  <img src="https://img.shields.io/badge/GITHUB-151E2D?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white)](https://verdant-sprinkles-13969a.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-242938?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gopal597)
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ================= -->
-
-## ◈ 01. WHO AM I?
+## ✧ A LITTLE ABOUT ME
 
 ```javascript
-const developer = {
-    name: "Gopal Ch Pandit",
-    location: "India",
-    role: "Full Stack Developer",
+class Developer {
 
-    currentlyLearning: [
-        "Advanced Node.js",
-        "React.js",
-        "System Design",
-        "Docker & CI/CD"
-    ],
+    constructor() {
+        this.name = "Gopal Ch Pandit";
+        this.location = "India";
+        this.identity = "Developer";
+        this.mindset = "Always Learning";
+    }
 
-    interests: [
-        "Backend Engineering",
-        "REST API Development",
-        "Database Architecture",
-        "Problem Solving"
-    ],
+    get ambition() {
+        return "Become a better engineer every day.";
+    }
 
-    mindset: "Learn. Build. Improve. Repeat."
-};
+    get hobbies() {
+        return [
+            "Writing Code",
+            "Learning Technology",
+            "Solving Problems",
+            "Exploring New Ideas"
+        ];
+    }
+}
+
+const me = new Developer();
 ```
 
-I'm passionate about developing applications that solve real-world problems.
-
-I enjoy working with backend technologies, designing APIs, managing databases and building complete web applications.
-
 ---
 
-## ◈ 02. TECH ARSENAL
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-## ◈ 03. SELECTED PROJECTS
-
-### `01` Employee Management System
-
-**A secure employee management platform**
-
-- Role-based Admin and Employee authentication.
-- JWT access and refresh tokens.
-- Password hashing and reset functionality.
-- Employee management and status control.
-- Automated API testing with Jest and Supertest.
-
-### `02` Smart Service & Repair Management
-
-**A real-world service management application**
-
-- Customer service requests.
-- Repair tracking and status management.
-- Estimates, billing and inventory.
-- Customer reviews and staff management.
-
-### `03` Product Management System
-
-**A complete product management application**
-
-- CRUD operations and product filtering.
-- Image uploads using Cloudinary.
-- MongoDB database management.
-- Soft delete and restore functionality.
-
----
-
-## ◈ 04. CURRENTLY EXPLORING
-
-| Focus | Direction |
-|---|---|
-| Backend | Advanced Node.js & Express |
-| Frontend | React.js |
-| Database | MongoDB Aggregation |
-| Testing | Jest & Supertest |
-| DevOps | Docker & CI/CD |
-| Problem Solving | Data Structures & Algorithms |
-
----
-
-## ◈ 05. DEVELOPER PHILOSOPHY
-
-> Great software is not just about writing code. It's about solving problems, understanding people and continuously improving.
+## ◈ MY TECHNOLOGY WORLD
 
 <div align="center">
 
-### BUILD WITH PURPOSE. CODE WITH PASSION.
+### LANGUAGES
+
+`JavaScript` · `Python` · `C`
+
+### FRONTEND
+
+`HTML5` · `CSS3` · `Bootstrap` · `React.js` · `EJS`
+
+### BACKEND
+
+`Node.js` · `Express.js` · `REST API` · `JWT`
+
+### DATABASE
+
+`MongoDB` · `Mongoose` · `MySQL`
+
+### TESTING & TOOLS
+
+`Jest` · `Supertest` · `Postman` · `Git` · `GitHub` · `Docker`
+
+</div>
+
+---
+
+## ⌘ WHAT DRIVES ME
+
+| No. | My Developer Mindset |
+|:---:|---|
+| 01 | Think before writing code |
+| 02 | Focus on clean and maintainable code |
+| 03 | Learn from errors and debugging |
+| 04 | Build solutions that solve real problems |
+| 05 | Never stop improving |
+
+---
+
+## ⚡ CURRENTLY EVOLVING
+
+- Improving backend development with Node.js and Express.
+- Exploring advanced MongoDB and database architecture.
+- Strengthening React.js knowledge.
+- Practicing automated testing with Jest and Supertest.
+- Exploring Docker and CI/CD workflows.
+- Improving Data Structures and Algorithms.
+
+---
+
+## ◉ BEYOND THE CODE
+
+I believe every error teaches something, every challenge makes us stronger, and every small improvement matters.
+
+**My goal is not just to learn more technologies. My goal is to become a better problem solver.**
+
+---
+
+<div align="center">
+
+### ✦ THINK DIFFERENT. BUILD BETTER. KEEP GROWING.
 
 **Gopal Ch Pandit**
 
-[Portfolio](https://verdant-sprinkles-13969a.netlify.app/) · [GitHub](https://github.com/gopal597)
+[Explore My Portfolio](https://verdant-sprinkles-13969a.netlify.app/)
 
-`Thanks for visiting my digital space.`
+`console.log("The journey continues...");`
 
 </div>
