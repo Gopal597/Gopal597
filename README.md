@@ -15,7 +15,6 @@
 
 ---
 
-## ✧ A LITTLE ABOUT ME
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001B12,50:003B25,100:001B12&height=180&section=header&text=DIGITAL%20WORLD&fontSize=35&fontColor=00FF88&animation=fadeIn&fontAlignY=50" />
