@@ -17,33 +17,15 @@
 
 ## ✧ A LITTLE ABOUT ME
 
-```javascript
-class Developer {
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=class+Developer+%7B;name+%3D+%22Gopal+Ch+Pandit%22;location+%3D+%22India%22;mindset+%3D+%22Always+Learning%22;ambition+%3D+%22Become+a+better+engineer%22;%7D" alt="Animated Developer Code" />
+</p>
 
-    constructor() {
-        this.name = "Gopal Ch Pandit";
-        this.location = "India";
-        this.identity = "Developer";
-        this.mindset = "Always Learning";
-    }
-
-    get ambition() {
-        return "Become a better engineer every day.";
-    }
-
-    get hobbies() {
-        return [
-            "Writing Code",
-            "Learning Technology",
-            "Solving Problems",
-            "Exploring New Ideas"
-        ];
-    }
-}
-
-const me = new Developer();
-```
-
+- 🌱 Currently learning Backend Development
+- 💻 Building Full Stack / MERN Stack Projects
+- 🧠 Learning Data Structures & Algorithms
+- 🔥 Practicing problem solving on LeetCode
+- ⚡ Fun fact: I love solving real-world coding problems!
 ---
 ## ◈ MY TECHNOLOGY WORLD
 
