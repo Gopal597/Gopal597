@@ -18,15 +18,17 @@
 ## ✧ A LITTLE ABOUT ME
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=class+Developer+%7B;name+%3D+%22Gopal+Ch+Pandit%22;location+%3D+%22India%22;mindset+%3D+%22Always+Learning%22;ambition+%3D+%22Become+a+better+engineer%22;%7D" alt="Animated Developer Code" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:001B12,50:003B25,100:001B12&height=180&section=header&text=DIGITAL%20WORLD&fontSize=35&fontColor=00FF88&animation=fadeIn&fontAlignY=50" />
 </p>
 
-- 🌱 Currently learning Backend Development
-- 💻 Building Full Stack / MERN Stack Projects
-- 🧠 Learning Data Structures & Algorithms
-- 🔥 Practicing problem solving on LeetCode
-- ⚡ Fun fact: I love solving real-world coding problems!
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=700&color=00FF88&center=true&vCenter=true&width=650&lines=Initializing+Digital+Environment...;Loading+Technology+Modules...;Building+Modern+Web+Applications...;Exploring+Backend+Architecture...;Always+Learning.+Always+Building." alt="Digital Technology Animation" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-00C853?style=for-the-badge&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/MODE-DEVELOPMENT-003B25?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 ## ◈ MY TECHNOLOGY WORLD
 
 ### `01` — PROGRAMMING LANGUAGES
