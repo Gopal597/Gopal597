@@ -1,118 +1,79 @@
-<div align="center">
+ <div align="center">
 
-# ✦ GOPAL CH PANDIT
+# G O P A L  C H  P A N D I T
 
-### `Developer | Creator | Lifelong Learner`
+`FULL STACK DEVELOPER`  ·  `INDIA`
 
-**I don't just write code. I build, explore and evolve.**
+**Crafting code. Exploring technology. Building better solutions.**
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white)](https://verdant-sprinkles-13969a.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB-242938?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gopal597)
+[ MY PORTFOLIO ↗](https://verdant-sprinkles-13969a.netlify.app/)  ·  [GITHUB](https://github.com/gopal597)
 
 </div>
 
 ---
 
-## ✧ A LITTLE ABOUT ME
+### `01` / DEVELOPER PROFILE
 
 ```javascript
-class Developer {
+// developer.js
 
-    constructor() {
-        this.name = "Gopal Ch Pandit";
-        this.location = "India";
-        this.identity = "Developer";
-        this.mindset = "Always Learning";
-    }
+const developer = {
+    name: "Gopal Ch Pandit",
+    role: "Full Stack Developer",
+    location: "India",
 
-    get ambition() {
-        return "Become a better engineer every day.";
-    }
+    passion: "Building real-world applications",
 
-    get hobbies() {
-        return [
-            "Writing Code",
-            "Learning Technology",
-            "Solving Problems",
-            "Exploring New Ideas"
-        ];
-    }
-}
+    currentlyLearning: [
+        "Backend Development",
+        "React.js",
+        "System Design"
+    ],
 
-const me = new Developer();
+    philosophy: "Write clean code. Think deeply."
+};
+
+export default developer;
 ```
 
----
+### `02` / TECHNICAL SKILLS
 
-## ◈ MY TECHNOLOGY WORLD
+**LANGUAGES**
 
-<div align="center">
+`JavaScript` `Python` `C`
 
-### LANGUAGES
+**FRONTEND**
 
-`JavaScript` · `Python` · `C`
+`HTML5` `CSS3` `Bootstrap` `React.js` `EJS`
 
-### FRONTEND
+**BACKEND**
 
-`HTML5` · `CSS3` · `Bootstrap` · `React.js` · `EJS`
+`Node.js` `Express.js` `REST API`
 
-### BACKEND
+**DATABASE**
 
-`Node.js` · `Express.js` · `REST API` · `JWT`
+`MongoDB` `Mongoose` `MySQL`
 
-### DATABASE
+**TOOLS & TESTING**
 
-`MongoDB` · `Mongoose` · `MySQL`
-
-### TESTING & TOOLS
-
-`Jest` · `Supertest` · `Postman` · `Git` · `GitHub` · `Docker`
-
-</div>
-
----
-
-## ⌘ WHAT DRIVES ME
-
-| No. | My Developer Mindset |
-|:---:|---|
-| 01 | Think before writing code |
-| 02 | Focus on clean and maintainable code |
-| 03 | Learn from errors and debugging |
-| 04 | Build solutions that solve real problems |
-| 05 | Never stop improving |
-
----
-
-## ⚡ CURRENTLY EVOLVING
-
-- Improving backend development with Node.js and Express.
-- Exploring advanced MongoDB and database architecture.
-- Strengthening React.js knowledge.
-- Practicing automated testing with Jest and Supertest.
-- Exploring Docker and CI/CD workflows.
-- Improving Data Structures and Algorithms.
-
----
-
-## ◉ BEYOND THE CODE
-
-I believe every error teaches something, every challenge makes us stronger, and every small improvement matters.
-
-**My goal is not just to learn more technologies. My goal is to become a better problem solver.**
+`Git` `GitHub` `Postman` `Jest` `Supertest` `Docker`
 
 ---
 
 <div align="center">
 
-### ✦ THINK DIFFERENT. BUILD BETTER. KEEP GROWING.
+### `03` / THE MINDSET
 
-**Gopal Ch Pandit**
+```text
+> THINK
+> CODE
+> DEBUG
+> LEARN
+> REPEAT
+```
 
-[Explore My Portfolio](https://verdant-sprinkles-13969a.netlify.app/)
+**Building something better every day.**
 
-`console.log("The journey continues...");`
+[EXPLORE MY PORTFOLIO →](https://verdant-sprinkles-13969a.netlify.app/)
 
 </div>
